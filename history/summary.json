@@ -11,10 +11,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
     "time": 853,
-    "timeDay": 920,
-    "timeWeek": 713,
-    "timeMonth": 792,
-    "timeYear": 848,
+    "timeDay": 745,
+    "timeWeek": 716,
+    "timeMonth": 799,
+    "timeYear": 844,
     "dailyMinutesDown": {
       "2026-10-27": 63,
       "2026-10-26": 129
@@ -31,11 +31,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
-    "time": 884,
-    "timeDay": 582,
-    "timeWeek": 745,
-    "timeMonth": 806,
-    "timeYear": 876,
+    "time": 883,
+    "timeDay": 604,
+    "timeWeek": 720,
+    "timeMonth": 802,
+    "timeYear": 875,
     "dailyMinutesDown": {
       "2026-03-25": 56,
       "2026-04-17": 134
@@ -47,16 +47,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/plugins.octoprint.org.ico",
     "slug": "plugins-octoprint-org",
     "status": "up",
-    "uptime": "95.35%",
+    "uptime": "95.36%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
     "time": 927,
-    "timeDay": 715,
-    "timeWeek": 979,
-    "timeMonth": 902,
-    "timeYear": 910,
+    "timeDay": 775,
+    "timeWeek": 954,
+    "timeMonth": 903,
+    "timeYear": 906,
     "dailyMinutesDown": {
       "2026-10-27": 63,
       "2026-10-26": 129
@@ -74,10 +74,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 856,
-    "timeDay": 975,
-    "timeWeek": 1040,
-    "timeMonth": 1118,
-    "timeYear": 853,
+    "timeDay": 794,
+    "timeWeek": 997,
+    "timeMonth": 1122,
+    "timeYear": 852,
     "dailyMinutesDown": {}
   }
 ]
